@@ -13,3 +13,9 @@ def about():
         "role": "AI Graduate",
         "company": "Takealot"
     }
+@app.get("/team")
+def team():
+    return {
+        "company": "Takealot",
+        "team": "AI Graduate Programme"
+    }
