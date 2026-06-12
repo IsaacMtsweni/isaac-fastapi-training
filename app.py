@@ -13,3 +13,9 @@ def about():
         "role": "AI Graduate",
         "company": "Takealot"
     }
+
+@app.post("/login")
+def login():
+    return {
+        "message": "Login successful"
+    }
