@@ -19,3 +19,10 @@ def team():
         "company": "Takealot",
         "team": "AI Graduate Programme"
     }
+
+@app.get("/group")
+def group():
+    return {
+        "company": "Takemoreee",
+        "team": "Graduate Programme"
+    }
