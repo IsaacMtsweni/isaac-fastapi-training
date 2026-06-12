@@ -1,3 +1,4 @@
 print("Hello Isaac")
 print("Welcome to Python")
-print("Takealot AI Graduate Programme")
+print("AI Graduate Programme")
+print("2026 JUNE")
